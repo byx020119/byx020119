@@ -1,26 +1,22 @@
-## Welcome 👋
+### Hi, I'm BaiYu
 
-Hi,I'm BaiYu.
+I'm a CS Master's student at UCAS (ISCAS) in Beijing, working on AI algorithms (generative recommendation, LLMs, and autonomous driving).
 
-<!--
-- 🔭 I’m currently working on Neural Networks and Computer Vision.
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-<!--
- ![](https://github.com/byx020119/byx020119/blob/main/source/picture.gif?raw=true)
- -->
-- 🌱 I am currently studying AI-related content, specifically focusing on the perception aspect in autonomous driving technology.
-- 📫 Please contact me via email byx020119@foxmail.com.
-- 👯 In my spare time, aside from the focus on autonomous driving, I also have an interest in Go engines such as KataGo. If you share this enthusiasm, feel free to reach out to me for discussion or exchange on the topic.
+Most of what I put on GitHub is side stuff I like tinkering with: AI toolchains, automation workflows, and AI trading. I also occasionally check out Go engines like KataGo.
 
-Aside from email, you can also contact me through the following ways:
-- WeChat: byxbaiyu
-- Twitter: BaiYu0119
+Feel free to reach out: [byx020119@gmail.com](mailto:byx020119@gmail.com) · [X (@BaiYu0119)](https://x.com/BaiYu0119)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/byx020119/byx020119/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/byx020119/byx020119/output/github-contribution-grid-snake.svg">
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/byx020119/byx020119/output/github-contribution-grid-snake.svg">
+</picture>
+
+<p align="center">
+  <a href="https://github.com/byx020119">
+    <img src="https://github-stats-extended.vercel.app/api?username=byx020119&show_icons=true&hide_border=true" alt="BaiYu's GitHub stats" />
+  </a>
+</p>
 
 ## 
 <!--
