@@ -6,12 +6,6 @@ Most of what I put on GitHub is side stuff I like tinkering with: AI toolchains,
 
 Feel free to reach out: [byx020119@gmail.com](mailto:byx020119@gmail.com) · [X (@BaiYu0119)](https://x.com/BaiYu0119)
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/byx020119/byx020119/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/byx020119/byx020119/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/byx020119/byx020119/output/github-contribution-grid-snake.svg">
-</picture>
-
 <p align="center">
   <a href="https://github.com/byx020119">
     <img src="https://github-stats-extended.vercel.app/api?username=byx020119&show_icons=true&hide_border=true" alt="BaiYu's GitHub stats" />
