@@ -1,10 +1,10 @@
 ### Hi, I'm BaiYu 👋
 
-I'm a CS Master's student at UCAS (ISCAS) in Beijing 💻, working on AI algorithms (generative recommendation, LLMs, and autonomous driving).
+I'm an AI algorithm engineer 💻, focusing on **generative recommendation**, **large language models (LLMs)**, and **autonomous driving**. I enjoy bridging research ideas with practical systems and turning interesting concepts into things that actually run.
 
-Most of what I put on GitHub is side stuff I like tinkering with: AI toolchains 🛠️, automation workflows ⚡, and AI trading 📈. I also occasionally check out Go engines like KataGo ⚫⚪.
+Outside of my day-to-day algorithm work, GitHub is my playground for side projects and hands-on tinkering. Lately, I've been spending a lot of time building and experimenting with **AI toolchains & agents** 🛠️ (local/cloud model workflows, MCP integrations, and coding agents) as well as **automation workflows** ⚡ to streamline everyday dev and personal setups. I also love exploring **AI-assisted trading & quantitative strategies** 📈, and occasionally dive back into **Go engines like KataGo** ⚫⚪ and self-play RL just for the fun of it.
 
-Feel free to reach out: ✉️ [byx020119@gmail.com](mailto:byx020119@gmail.com) · 💬 [X (@BaiYu0119)](https://x.com/BaiYu0119)
+Always happy to chat about AI, cool tools, or interesting side projects — feel free to reach out: ✉️ [byx020119@gmail.com](mailto:byx020119@gmail.com) · 💬 [X (@BaiYu0119)](https://x.com/BaiYu0119)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/byx020119/byx020119/output/github-contribution-grid-snake-dark.svg">
