@@ -1,0 +1,45 @@
+name: Update 3D contribution calendar
+
+on:
+  schedule:
+    - cron: "17 19 * * *" # 03:17 UTC+8
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: profile-3d
+
+jobs:
+  calendar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          ref: output
+
+      - name: Generate contribution charts
+        uses: yoshi389111/github-profile-3d-contrib@7d95e7d4cdc028dd1e1cbd957d65f35efb12ae39 # v0.9.3
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+
+      - name: Publish a single snapshot of the two charts
+        shell: bash
+        run: |
+          charts=(profile-3d-contrib/profile-{green-animate,night-view}.svg)
+          for chart in "${charts[@]}"; do
+            test -s "$chart"
+            grep -q '<svg ' "$chart"
+          done
+          # Keep generated files on output. Never rewrite the profile's main branch.
+          previous=$(git rev-parse HEAD)
+          git add -- "${charts[@]}"
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          snapshot=$(git commit-tree "$(git write-tree)" -m '3D contribution calendar')
+          git push --force-with-lease="refs/heads/output:$previous" origin "$snapshot:refs/heads/output"
